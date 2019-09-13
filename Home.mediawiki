@@ -1,0 +1,4 @@
+# Timon Wiki
+
+Some entry points:
+* [[sample configs]] with documentation
